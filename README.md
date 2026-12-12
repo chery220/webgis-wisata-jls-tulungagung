@@ -21,4 +21,4 @@ Aplikasi peta digital interaktif berbasis web untuk memvisualisasikan sebaran ob
 - Data spasial format GeoJSON (`EPSG:4326`)
 
 ## Link Web Map Online
-- URL: `[Isi dengan link GitHub Pages / Netlify setelah deploy]`
+- URL: `https://chery220.github.io/webgis-wisata-jls-tulungagung/`
