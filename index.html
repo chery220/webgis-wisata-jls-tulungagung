@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGIS Pariwisata Pantai JLS — Kabupaten Tulungagung</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>WebGIS Wisata Pantai JLS</h1>
+      <p>Pemetaan Objek Wisata &amp; Aksesibilitas Kabupaten Tulungagung</p>
+    </div>
+    <div class="search-wrap">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Cari pantai JLS (mis. Gemah, Sine)..."
+        autocomplete="off"
+      />
+      <button id="resetBtn" type="button" title="Reset tampilan ke Tulungagung">Reset</button>
+      <ul id="searchResults" class="search-results" hidden></ul>
+    </div>
+  </header>
+
+  <main class="map-container">
+    <div id="map"></div>
+
+    <aside class="legend-card" id="legendCard">
+      <div class="legend-header">
+        <strong>Legenda</strong>
+        <button id="toggleLegendBtn" type="button" aria-label="Tutup/buka legenda">–</button>
+      </div>
+      <div class="legend-body" id="legendBody">
+        <div class="legend-item"><span class="dot dot-jls"></span> Pantai Akses Langsung JLS</div>
+        <div class="legend-item"><span class="dot dot-lokal"></span> Pantai Akses Jalan Lokal</div>
+        <div class="legend-item"><span class="dot dot-simpul"></span> Simpul Transportasi</div>
+        <div class="legend-item"><span class="line line-rute"></span> Rute Aksesibilitas (Stasiun)</div>
+        <div class="legend-item"><span class="line line-jalan"></span> Jaringan Jalan Utama</div>
+        <div class="legend-item"><span class="box box-buffer"></span> Zona Buffer 1 km Jalan</div>
+        <div class="legend-item"><span class="box box-kec"></span> Batas Kecamatan</div>
+      </div>
+    </aside>
+  </main>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="app.js"></script>
+</body>
+</html>
